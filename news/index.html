@@ -47,7 +47,7 @@
 
   <section class="news-scan" id="scan-2026-12-25">
     <h2>18 Dec to 25 Dec 2026</h2>
-    <p class="news-week-meta">13 stories from 24 searches</p>
+    <p class="news-week-meta">20 stories from 31 searches</p>
     <h3 class="news-theme">Sovereign AI</h3>
     <ul class="news-list">
       <li>
@@ -77,6 +77,16 @@
         <p class="news-summary">Epoch found that leading open models below 40 billion parameters matched historical frontier capability levels an average of 11.2 months later. The gap varied substantially by task, with coding and science closer to the frontier than factual recall.</p>
       </li>
       <li>
+        <a class="news-title" href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="noopener">Nemotron-Labs Cascade-3</a>
+        <p class="news-meta">NVIDIA · <time datetime="2026-12-18">18 Dec 2026</time></p>
+        <p class="news-summary">NVIDIA released an open 30-billion-parameter mixture-of-experts model with 3 billion active parameters for agentic coding. Its model card provides weights under OpenMDW 1.1 and self-hosted inference instructions.</p>
+      </li>
+      <li>
+        <a class="news-title" href="https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF-Q4" rel="noopener">SenseNova-Decision-4B-GGUF-Q4</a>
+        <p class="news-meta">SenseNova · <time datetime="2026-12-24">24 Dec 2026</time></p>
+        <p class="news-summary">SenseNova released Apache-2.0 Q4 weights for its 4-billion-parameter multimodal decision model. The weights and required vision projector total approximately 3.435 GB, and outputs include option probabilities, object locations, and video event boundaries.</p>
+      </li>
+      <li>
         <a class="news-title" href="https://huggingface.co/tencent/Hy4.1-flash" rel="noopener">tencent/Hy4.1-flash</a>
         <p class="news-meta">Tencent · <time datetime="unknown">date not given</time></p>
         <p class="news-summary">Tencent released Hy4.1 flash and an INT4 variant as open weights, with image and text input and a one-million-token context window. The model card supplies local deployment instructions and identifies the custom Tencent Hy License.</p>
@@ -95,14 +105,32 @@
         <p class="news-summary">Researchers present an implemented architecture that separates agents handling confidential data from agents communicating with external services. Screened, structured messages and kernel-enforced isolation control information passing between them.</p>
       </li>
       <li>
+        <a class="news-title" href="https://nvd.nist.gov/vuln/detail/cve-2026-158234" rel="noopener">CVE-2026-158234 Detail</a>
+        <p class="news-meta">NIST National Vulnerability Database · <time datetime="2026-12-22">22 Dec 2026</time></p>
+        <p class="news-summary">Flowise versions 3.1.0 through 3.1.4 can expose MCP bearer tokens, configurations, and authentication headers through public chatflow endpoints without authentication.</p>
+      </li>
+      <li>
         <a class="news-title" href="https://agentbaseline.org/reference-architecture/secure-business-agents" rel="noopener">Secure Business Agents: A Reference Architecture</a>
         <p class="news-meta">Agent Baseline · <time datetime="2026-12-21">21 Dec 2026</time></p>
         <p class="news-summary">Agent Baseline published a reference architecture covering containment, agent supply chains, identity and access, and observability. It places enforcement outside agents and preserves the initiating person&#x27;s identity across delegation.</p>
       </li>
       <li>
+        <a class="news-title" href="https://access.redhat.com/security/cve/cve-2026-157950" rel="noopener">CVE-2026-157950</a>
+        <p class="news-meta">Red Hat · <time datetime="unknown">date not given</time></p>
+        <p class="news-summary">Red Hat disclosed a Quarkus MCP extension flaw that lets an authenticated attacker intercept, modify, or terminate another user&#x27;s notification streams. The implementation lacks proper connection ownership validation.</p>
+      </li>
+      <li>
         <a class="news-title" href="https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions" rel="noopener">China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US — ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions</a>
         <p class="news-meta">Tom&#x27;s Hardware · <time datetime="2026-12-23">23 Dec 2026</time></p>
         <p class="news-summary">Reporting on Okta&#x27;s O-UNC-103 investigation describes attackers using AI agents and compromised credentials against chipmakers and other institutions. Observed activity included privileged account changes and access to cloud consoles, development tools and databases; victims and confirmed data losses were not disclosed.</p>
+      </li>
+    </ul>
+    <h3 class="news-theme">Supply chain and provenance</h3>
+    <ul class="news-list">
+      <li>
+        <a class="news-title" href="https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/" rel="noopener">Hugging Face&#x27;s Commit History Exposed an Attacker&#x27;s AI Infrastructure Testing Lab</a>
+        <p class="news-meta">JFrog Security Research · <time datetime="2026-12-23">23 Dec 2026</time></p>
+        <p class="news-summary">JFrog found more than 40 repositories containing malicious model files and probes targeting model ingestion infrastructure. The evidence indicates coordinated testing, but does not establish successful compromise of the targeted services.</p>
       </li>
     </ul>
     <h3 class="news-theme">Data sovereignty and regulation</h3>
@@ -111,6 +139,11 @@
         <a class="news-title" href="https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf" rel="noopener">Regulatory Framework for Artificial Intelligence in India</a>
         <p class="news-meta">Ministry of Electronics and Information Technology, India · <time datetime="2026-12-24">24 Dec 2026</time></p>
         <p class="news-summary">MeitY published a consultation draft seeking views on India&#x27;s AI regulatory framework. It considers data provenance, access controls, human oversight, and safeguards for autonomous systems; it is not final policy.</p>
+      </li>
+      <li>
+        <a class="news-title" href="https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f" rel="noopener">Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns</a>
+        <p class="news-meta">Associated Press · <time datetime="2026-12-24">24 Dec 2026</time></p>
+        <p class="news-summary">A Dutch court banned sales of Meta&#x27;s smart glasses and restricted use of recordings of Netherlands residents for AI training. Meta said it would appeal.</p>
       </li>
       <li>
         <a class="news-title" href="https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f" rel="noopener">OpenAI&#x27;s Altman warns AI has reached a turning point, urges stronger federal oversight</a>
@@ -124,6 +157,11 @@
         <a class="news-title" href="https://www.itpro.com/it-leadership/two-in-five-uk-firms-hit-major-roadblocks-with-ai-adoption" rel="noopener">Two-in-five UK firms hit major roadblocks with AI adoption</a>
         <p class="news-meta">IT Pro · <time datetime="2026-12-23">23 Dec 2026</time></p>
         <p class="news-summary">Reporting on British Chambers of Commerce and University of Essex research, IT Pro says two-in-five firms experienced technical or organizational problems after adopting AI. Technical problems affected firms of all sizes and were associated with an 11-percentage-point lower likelihood of meeting investment targets.</p>
+      </li>
+      <li>
+        <a class="news-title" href="https://www.itpro.com/it-operations/finops/it-costs-are-rising-are-our-controls-keeping-up" rel="noopener">IT costs are rising – are our controls keeping up?</a>
+        <p class="news-meta">IT Pro · <time datetime="2026-12-24">24 Dec 2026</time></p>
+        <p class="news-summary">This analysis examines rising hardware, cloud, SaaS, and AI costs and the need to connect spending to business outcomes. It highlights FOCUS as a standard for comparing billing and consumption across providers.</p>
       </li>
       <li>
         <a class="news-title" href="https://www.withum.ai/resources/what-2026-taught-the-mid-market-about-ai-agent-risks-and-management/" rel="noopener">What 2026 Taught the Mid-Market About AI Agent Risks and Management</a>
